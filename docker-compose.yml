@@ -1,0 +1,9 @@
+services:
+  scalper:
+    build:
+      context: .
+      dockerfile: dockerfile
+    container_name: flattrade-scalper
+    env_file:
+      - /home/ubuntu/keys/.env
+    restart: unless-stopped

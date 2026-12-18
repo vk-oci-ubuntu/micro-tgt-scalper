@@ -1,0 +1,29 @@
+# Secrets & Environment
+.env
+.env.*
+*.pem
+*.key
+token.json
+session.json
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+
+# OS & Editors
+.DS_Store
+.vscode/
